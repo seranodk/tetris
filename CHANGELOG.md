@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.4 – 2026-11-26
+- Ny knap: pil ned flytter brikken ét skridt ned pr. tryk
+- Den lilla dobbelt-pil er igen lynhurtig (hold inde) – styring af enkelte skridt sker nu med pil ned
+
 ## v1.3 – 2026-11-16
 - Hold-knappen falder nu langsommere (ca. 3× langsommere end v1.2), så man kan nå at trykke flere gange og styre brikken inden den når bunden
 
