@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5 – 2026-11-26
+- Lilla dobbelt-pil sender igen brikken ned med det samme (hard drop)
+- Pil ned kan holdes nede og falder ca. 5× hurtigere end normal faldhastighed (soft drop)
+
 ## v1.4 – 2026-11-26
 - Ny knap: pil ned flytter brikken ét skridt ned pr. tryk
 - Den lilla dobbelt-pil er igen lynhurtig (hold inde) – styring af enkelte skridt sker nu med pil ned
